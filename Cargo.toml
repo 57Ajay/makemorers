@@ -1,6 +1,17 @@
 [package]
 name = "makemorers"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+description = "Character-level language models with a pure Rust tensor autograd engine"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[profile.dev]
+opt-level = 2
+
+[profile.test]
+opt-level = 2
 
 [dependencies]
